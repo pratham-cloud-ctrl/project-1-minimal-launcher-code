@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Minimalist Launcher",
+  "description": "A premium, monochrome digital detox launcher inspired by minimalist phone, featuring custom app blocking, mindful delays, focus modes, and deep-screen statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
